@@ -19,7 +19,14 @@ if [ ! -d src-layout ]; then
   mkdir -p src-layout
   curl -sfL --retry 3 "https://codeload.github.com/zonetecde/mushaf-layout/tar.gz/$LAYOUT_SHA" | tar xz -C src-layout --strip-components=1 --wildcards '*/fonts/QPC1/*'
 fi
-cp src-layout/fonts/QPC1/p*.woff2 site/fonts/qpc/
+# تحويل خطوط الصفحات من woff2 إلى ttf: بعض متصفحات الجوال ترفض ملفات woff2 هذه
+python3 - <<'PY'
+import glob, os
+from fontTools.ttLib import TTFont
+for p in sorted(glob.glob("src-layout/fonts/QPC1/p*.woff2")):
+    f = TTFont(p); f.flavor = None
+    f.save("site/fonts/qpc/" + os.path.basename(p).replace(".woff2", ".ttf"))
+PY
 cp src-layout/fonts/QPC1/QPC1BSML.ttf site/fonts/qpc/bsml.ttf
 touch site/.nojekyll
 du -sh site

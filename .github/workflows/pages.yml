@@ -22,8 +22,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - name: بناء الموقع
-        run: ./scripts/build_site.sh
+        run: |
+          pip install fonttools brotli
+          ./scripts/build_site.sh
       - name: اختبار محرّك «تلاوة» على سورة الفاتحة
         continue-on-error: true
         run: |

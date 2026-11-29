@@ -145,21 +145,23 @@ function follow(r) {
 
 // ---- صفحة المصحف بخطوط QPC V1
 const fontsLoaded = new Map();
+const loadedFace = (fam) => [...document.fonts].some((f) => f.family.replace(/["']/g, "") === fam && f.status === "loaded");
 /** يحمّل خط الصفحة بقاعدة @font-face ثم يتحقق منه؛ ويعيد المحاولة مرة عند الفشل. */
 function pageFont(n) {
   if (fontsLoaded.has(n)) return fontsLoaded.get(n);
-  const fam = `qpc${n}`, url = `${BASE}fonts/qpc/p${String(n).padStart(3, "0")}.woff2`;
+  const fam = `qpc${n}`, url = `${BASE}fonts/qpc/p${String(n).padStart(3, "0")}.ttf?v=2`;
   const st = document.createElement("style");
-  st.textContent = `@font-face{font-family:"${fam}";src:url("${url}") format("woff2");font-display:block}`;
+  st.textContent = `@font-face{font-family:"${fam}";src:url("${url}") format("truetype");font-display:block}`;
   document.head.appendChild(st);
   const tryLoad = async () => {
     await document.fonts.load(`20px "${fam}"`, "\uFB51");
-    if (!document.fonts.check(`20px "${fam}"`, "\uFB51")) throw new Error("font");
+    if (!loadedFace(fam)) throw new Error("font");
   };
   const p = tryLoad().catch(() => new Promise((r) => setTimeout(r, 800)).then(tryLoad))
     .catch(async () => {
       // آخر محاولة: FontFace مباشرة
       const f = new FontFace(fam, `url(${url})`); await f.load(); document.fonts.add(f);
+      if (!loadedFace(fam)) throw new Error("font");
     })
     .then(() => true, () => { fontsLoaded.delete(n); return false; });
   fontsLoaded.set(n, p);
