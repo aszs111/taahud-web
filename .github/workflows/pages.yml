@@ -1,0 +1,50 @@
+name: نشر الموقع
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: بناء الموقع
+        run: ./scripts/build_site.sh
+      - name: اختبار محرّك «تلاوة» على سورة الفاتحة
+        continue-on-error: true
+        run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null
+          mkdir -p /tmp/a
+          for a in 1 2 3 4 5 6 7; do curl -sfL --retry 3 -o /tmp/a/$a.mp3 "https://everyayah.com/data/Husary_128kbps/00100$a.mp3"; done
+          printf "file '%s'\n" /tmp/a/{1..7}.mp3 > /tmp/a/list.txt
+          ffmpeg -loglevel error -f concat -safe 0 -i /tmp/a/list.txt -ac 1 -ar 16000 -f s16le /tmp/fatiha.pcm
+          node scripts/test_engine.mjs site /tmp/fatiha.pcm "$(which google-chrome)"
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,286 @@
+eng-ajarberry|A. J. Arberry|English|ltr
+eng-abdelhaleem|Abdel Haleem|English|ltr
+eng-abdulhye|Abdul Hye|English|ltr
+eng-abdulmajiddarya|Abdul Majid Daryabadi|English|ltr
+eng-abdullahyusufal|Abdullah Yusuf Ali|English|ltr
+eng-abulalamaududi|Abul Ala Maududi|English|ltr
+eng-ahmedali|Ahmed Ali|English|ltr
+eng-aishabewley|Aisha Bewley|English|ltr
+eng-albilalmuhammad|Al Bilal Muhammad Et Al|English|ltr
+eng-alibakhtiarinej|Ali Bakhtiari Nejad|English|ltr
+eng-aliquliqarai|Ali Quli Qarai|English|ltr
+eng-aliquliqarai1|Ali Quli Qarai|English|ltr
+eng-aliunal|Ali Unal|English|ltr
+eng-almuntakhabfita|Almuntakhab Fi Tafsir Alquran Alkarim|English|ltr
+eng-drkamalomar|Dr Kamal Omar|English|ltr
+eng-drlalehbakhtiar|Dr Laleh Bakhtiar|English|ltr
+eng-drmunirmunshey|Dr Munir Munshey|English|ltr
+eng-edwardhenrypalm|Edward Henry Palmer|English|ltr
+eng-farookmalik|Farook Malik|English|ltr
+eng-georgesale|George Sale|English|ltr
+eng-hamidsaziz|Hamid S Aziz|English|ltr
+eng-johnmedowsrodwe|John Medows Rodwell|English|ltr
+eng-literal|Literal|English|ltr
+eng-maududi|Maududi|English|ltr
+eng-miraneesorigina|Mir Anees Original|English|ltr
+eng-miraneesuddin|Mir Aneesuddin|English|ltr
+eng-mohammadhabibsh|Mohammad Habib Shakir|English|ltr
+eng-mohammadshafi|Mohammad Shafi|English|ltr
+eng-mohammedmarmadu|Mohammed Marmaduke William Pickthall|English|ltr
+eng-muftitaqiusmani|Mufti Taqi Usmani|English|ltr
+eng-muhammadasad|Muhammad Asad|English|ltr
+eng-muhammadmahmoud|Muhammad Mahmoud Ghali|English|ltr
+eng-muhammadsarwar|Muhammad Sarwar|English|ltr
+eng-muhammadtaqiudd|Muhammad Taqi Ud Din Al Hilali And Muhammad Muhsin Khan|English|ltr
+eng-muhammadtaqiusm|Muhammad Taqi Usmani|English|ltr
+eng-mustafakhattaba|Mustafa Khattab Allah Edition|English|ltr
+eng-mustafakhattabg|Mustafa Khattab God Edition|English|ltr
+eng-njdawood|N J Dawood|English|ltr
+eng-rowwadtranslati|Rowwad Translation Center|English|ltr
+eng-safikaskas|Safi Kaskas|English|ltr
+eng-safiurrahmanalm|Safi Ur Rahman Al Mubarakpuri|English|ltr
+eng-shabbirahmed|Shabbir Ahmed|English|ltr
+eng-syedvickarahame|Syed Vickar Ahamed|English|ltr
+eng-talalaitaninewt|Talal A Itani New Translation|English|ltr
+eng-talalitani|Talal Itani|English|ltr
+eng-tbirving|Tbirving|English|ltr
+eng-themonotheistgr|The Monotheist Group Edition|English|ltr
+eng-themonotheistgr1|The Monotheist Group Edition|English|ltr
+eng-thestudyquran|The Study Quran|English|ltr
+eng-ummmuhammad|Umm Muhammad|English|ltr
+eng-wahiduddinkhan|Wahiduddin Khan|English|ltr
+eng-yusufaliorig|Yusuf Ali Orig|English|ltr
+ace-tgkhmahjiddinju|Tgk. H. Mahjiddin Jusuf|Achinese|ltr
+aar-sheikhmahmoudab|Sheikh Mahmoud Abdel Qader Hamz And Group Of Scholars|Afar|ltr
+afr-imammabaker|Imam M. A. Baker|Afrikaans|ltr
+sqi-fetimehdiu|Feti Mehdiu|Albanian|ltr
+sqi-hasanefendinahi|Hasan Efendi Nahi|Albanian|ltr
+sqi-hassannahi|Hassan Nahi|Albanian|ltr
+sqi-sherifahmeti|Sherif Ahmeti|Albanian|ltr
+sqi-unknown|Unknown|Albanian|ltr
+amh-muhammedsadiqan|Muhammed Sadiq And Muhammed Sani Habib|Amharic|ltr
+asm-shaykhrafeequli|Shaykh Rafeequl Islam Habibur Rahman|Assamese|ltr
+aze-alikhanmusayev|Alikhan Musayev|Azerbaijani|ltr
+aze-khanmusayev|Khan Musayev|Azerbaijani|ltr
+aze-vasimmammadaliy|Vasim Mammadaliyev And Ziya Bunyadov|Azerbaijani|ltr
+bam-deenmuhammad|Deen Muhammad|Bambara|rtl
+bam-fodisulimankant|Fodi Suliman Kanti|Bambara|rtl
+bam-karamobabamamad|Karamo Baba Mamadi Jani|Bambara|rtl
+ben-abubakrzakaria|Abu Bakr Zakaria|Bengali|ltr
+ben-muhiuddinkhan|Muhiuddin Khan|Bengali|ltr
+ben-zohurulhoque|Zohurul Hoque|Bengali|ltr
+ber-ramdaneatmansou|Ramdane At Mansour|Berber|ltr
+bos-besimkorkut|Besim Korkut|Bosnian|ltr
+bos-korkut|Korkut|Bosnian|ltr
+bos-muhamedmehanovi|Muhamed Mehanovic|Bosnian|ltr
+bos-mustafamlivo|Mustafa Mlivo|Bosnian|ltr
+bos-wwwislamhouseco|Www.islamhouse.com|Bosnian|ltr
+bul-tzvetantheophan|Tzvetan Theophanov|Bulgarian|ltr
+mya-alinuyin|Alin U Yin|Burmese|ltr
+mya-basein|Ba Sein|Burmese|ltr
+mya-ghazimohammadha|Ghazi Mohammad Hashim|Burmese|ltr
+mya-hashimtinmyint|Hashim Tin Myint|Burmese|ltr
+cat-yousseflyoussi|Youssef Lyoussi|Catalan|ltr
+nya-alhajiyusufmuha|Al Haji Yusuf Muhammad Kanyamula|Chichewa|ltr
+nya-khaledibrahimbe|Khaled Ibrahim Betala|Chichewa|ltr
+zho-majian|Ma Jian|Chinese(simplified)|ltr
+zho-mazhonggang|Ma Zhong Gang|Chinese(simplified)|ltr
+zho-muhammadmakin|Muhammad Makin|Chinese(simplified)|ltr
+zho-anonymousgroupo|Anonymous Group Of Translators|Chinese(traditional)|ltr
+zho-majian1|Ma Jian|Chinese(traditional)|ltr
+hrv-unknown|Unknown|Croatian|ltr
+ces-arnykl|A. R. Nykl|Czech|ltr
+ces-hadiabdollahian|Hadi Abdollahian|Czech|ltr
+ces-prekladihrbek|Preklad I. Hrbek|Czech|ltr
+dag-muhammadbabaght|Muhammad Baba Ghtobo|Dagbani|ltr
+dan-hadiabdollahian|Hadi Abdollahian|Danish|ltr
+dan-vandetaal|Van De Taal|Danish|ltr
+prs-mawlawimuhammad|Mawlawi Muhammad Anwar Badkhashani|Dari|rtl
+div-officeofthepres|Office Of The President Of Maldives|Divehi|rtl
+nld-fredleemhuis|Fred Leemhuis|Dutch|ltr
+nld-salomokeyzer|Salomo Keyzer|Dutch|ltr
+nld-sofianssiregar|Sofian S. Siregar|Dutch|ltr
+nld-unknown|Van De Taal|Dutch|ltr
+epo-hadiabdollahian|Hadi Abdollahian|Esperanto|ltr
+fil-abdullatifeduar|Abdullatif Eduardo M. Arceo|Filipino|ltr
+fil-wwwislamhouseco|Www.islamhouse.com|Filipino|ltr
+fin-unknown|Unknown|Finnish|ltr
+fra-islamicfoundati|Islamic Foundation|French|ltr
+fra-muhammadhameedu|Muhammad Hameedullah|French|ltr
+fra-muhammadhamidul|Muhammad Hamidullah|French|ltr
+fra-rashidmaash|Rashid Maash|French|ltr
+fra-shahnazsaidiben|Shahnaz Saidi Benbetka|French|ltr
+ful-rowadtranslatio|Rowad Translation Center And Islamhouse|Fulah|ltr
+lug-fareeqmusa|Fareeq Musa|Ganda|ltr
+deu-asfbubenheimand|A. S. F. Bubenheim And N. Elyas|German|ltr
+deu-aburidamuhammad|Abu Rida Muhammad Ibn Ahmad Ibn Rassoul|German|ltr
+deu-adeltheodorkhou|Adel Theodor Khoury|German|ltr
+deu-amirzaidan|Amir Zaidan|German|ltr
+deu-frankbubenheima|Frank Bubenheim And Nadeem Elyas|German|ltr
+guj-rabilaalomari|Rabila Al Omari|Gujarati|ltr
+hau-abubakarmahmood|Abubakar Mahmood Jummi|Hausa|ltr
+hau-abubakarmahmoud|Abubakar Mahmoud Gumi|Hausa|ltr
+heb-darusalamhousei|Darusalam House In Jerusalem|Hebrew|rtl
+heb-unknown|Unknown|Hebrew|rtl
+hin-maulanaazizulha|Maulana Azizul Haque Al Umari|Hindi|ltr
+hin-muhammadfarooqk|Muhammad Farooq Khan And Muhammad Ahmed|Hindi|ltr
+hin-suhelfarooqkhan|Suhel Farooq Khan And Saifur Rahman Nadwi|Hindi|ltr
+hun-drahmedabdelrah|Dr. Ahmed Abdel Rahman Okfat Tashaab|Hungarian|ltr
+ind-indonesianislam|Indonesian Islamic Affairs Ministry|Indonesian|ltr
+ind-jalaladdinalmah|Jalal Ad Din Al Mahalli And Jalal Ad Din As Suyuti|Indonesian|ltr
+ind-kingfahdcomplex|King Fahd Complex|Indonesian|ltr
+ind-muhammadquraish|Muhammad Quraish Shihab Et Al.|Indonesian|ltr
+ind-thesabiqcompany|The Sabiq Company|Indonesian|ltr
+ind-unknown|Unknown|Indonesian|ltr
+ilp-abdulazizgroaal|Abdul Aziz Gro Aalem Saromintang|Iranun|ltr
+ita-hamzarobertopic|Hamza Roberto Piccardo|Italian|ltr
+jpn-ryoichimita|Ryoichi Mita|Japanese|ltr
+jav-unknown|Unknown|Javanese|ltr
+kan-abdussalamputhi|Abdussalam Puthige|Kannada|ltr
+kaz-khalifahaltai|Khalifah Altai|Kazakh|ltr
+kaz-khalifahaltaich|Khalifah Altai Charity Foundation|Kazakh|ltr
+knx-unknown|Unknown|Kendayan|ltr
+khm-cambodianmuslim|Cambodian Muslim Community Development|Khmer|ltr
+kin-rmcrwanda|R. M. C. Rwanda|Kinyarwanda|ltr
+kin-rwandamuslimsas|Rwanda Muslims Association Team|Kinyarwanda|ltr
+kir-shamsaldinhakim|Shams Al Din Hakimov|Kirghiz|ltr
+kor-hamidchoi|Hamid Choi|Korean|ltr
+kor-unknown|Unknown|Korean|ltr
+kur-burhanmuhammada|Burhan Muhammad Amin|Kurdish|rtl
+kur-muhammadsalehba|Muhammad Saleh Bamoki|Kurdish|rtl
+kmr-unknown|Unknown|Kurmanji|ltr
+lat-hadiabdollahian|Hadi Abdollahian|Latin|ltr
+lin-zakariyamuhamme|Zakariya Muhammed Balingongo|Lingala|ltr
+luy-mohammadramadha|Mohammad Ramadhan Sebwa, Ramadhan Hajj Ndeka, Ismail Were, Musa Murasi Salim Kukuya, Yusuf Shiundu Malala, Yahya Wafula Ojwang, Haroon Albert Msah|Luyia|ltr
+mkd-macedonianschol|Macedonian Scholars|Macedonian|ltr
+mkd-sheikhhassangil|Sheikh Hassan Gilo|Macedonian|ltr
+msa-abdullahmuhamma|Abdullah Muhammad Basmeih|Malay|ltr
+mal-abdulhameedmada|Abdul Hameed Madani And Kunhi Mohammed|Malayalam|ltr
+mal-cheriyamundamab|Cheriyamundam Abdul Hameed And Kunhi Mohammed Parappoor|Malayalam|ltr
+mal-muhammadkarakun|Muhammad Karakunnu And Vanidas Elayavoor|Malayalam|ltr
+mlt-martinrzammitmu|Martin R. Zammit, Muhammad El Sadi|Maltese|ltr
+mrw-guroalimsaroman|Guro Alim Saromantang|Maranao|ltr
+mar-muhammadshafiia|Muhammad Shafi I Ansari|Marathi|ltr
+nep-ahlalhadithcent|Ahl Al Hadith Central Society Of Nepal|Nepali|ltr
+nor-einarberg|Einar Berg|Norwegian|ltr
+orm-ghaliapapurapag|Ghali Apapur Apaghuna|Oromo|ltr
+pan-drmuhamadhabibb|Dr. Muhamad Habib, Bhai Harpreet Singh, Maulana Wahiduddin Khan|Panjabi|ltr
+fas-abdolmohammaday|Abdolmohammad Ayati|Persian|rtl
+fas-abolfazlbahramp|Abolfazl Bahrampour|Persian|rtl
+fas-bahaoddinkhorra|Baha Oddin Khorramshahi|Persian|rtl
+fas-drhussientagi|Dr. Hussien Tagi|Persian|rtl
+fas-hussainansarian|Hussain Ansarian|Persian|rtl
+fas-islamhousecompe|Islamhouse.com Persian Team|Persian|rtl
+fas-mahdielahighoms|Mahdi Elahi Ghomshei|Persian|rtl
+fas-mohammadkazemmo|Mohammad Kazem Moezzi|Persian|rtl
+fas-mohammadmahdifo|Mohammad Mahdi Fooladvand|Persian|rtl
+fas-mohammadsadeqit|Mohammad Sadeqi Tehrani|Persian|rtl
+fas-mohsengharaati|Mohsen Gharaati|Persian|rtl
+fas-mostafakhorramd|Mostafa Khorramdel|Persian|rtl
+fas-nasermakaremshi|Naser Makarem Shirazi|Persian|rtl
+fas-sayyedjalaloddi|Sayyed Jalaloddin Mojtabavi|Persian|rtl
+fas-unknown|Unknown|Persian|rtl
+pol-jozefabielawski|Jozefa Bielawskiego|Polish|ltr
+por-helminasr|Helmi Nasr|Portuguese|ltr
+por-samirelhayek|Samir El Hayek|Portuguese|ltr
+pus-abdulwalikhan|Abdulwali Khan|Pushto|rtl
+pus-zakariaabulsala|Zakaria Abulsalam|Pushto|rtl
+ron-georgegrigore|George Grigore|Romanian|ltr
+ron-hadiabdollahian|Hadi Abdollahian|Romanian|ltr
+ron-unknown|Unknown|Romanian|ltr
+run-sheikhamissirad|Sheikh Amissi Radjabu Ntamba|Rundi|ltr
+rus-abuadel|Abu Adel|Russian|ltr
+rus-elmirkuliev|Elmir Kuliev|Russian|ltr
+rus-gordysemyonovic|Gordy Semyonovich Sablukov|Russian|ltr
+rus-ignatyyulianovi|Ignaty Yulianovich Krachkovsky|Russian|ltr
+rus-magomednuriosma|Magomed Nuri Osmanovich Osmanov|Russian|ltr
+rus-ministryofawqaf|Ministry Of Awqaf, Egypt|Russian|ltr
+rus-vporokhova|V. Porokhova|Russian|ltr
+srp-rowwadtranslati|Rowwad Translation Center Islamhouse|Serbian|ltr
+sna-abdullahjmadini|Abdullah J. M. Adini And Students|Shona|ltr
+snd-tajmehmoodamrot|Taj Mehmood Amroti|Sindhi|rtl
+sin-naseemismailand|Naseem Ismail And Masoor Maulana, Kaleel|Sinhala|ltr
+sin-wwwislamhouseco|Www.islamhouse.com|Sinhala|ltr
+slk-hadiabdollahian|Hadi Abdollahian|Slovak|ltr
+som-abdullahhasanja|Abdullah Hasan Jacob|Somali|ltr
+som-mahmudmuhammada|Mahmud Muhammad Abduh|Somali|ltr
+som-shaykhmahmoodmu|Shaykh Mahmood Muhammad Abdu|Somali|ltr
+sot-sheikheliaskeke|Sheikh Elias Keketso Lelia|Sotho|ltr
+spa-abdulqadermouhe|Abdul Qader Mouheddine, Sirhan Ali Sanchez.|Spanish|ltr
+spa-islamicfoundati|Islamic Foundation|Spanish|ltr
+spa-islamicfoundati1|Islamic Foundation|Spanish|ltr
+spa-juliocortes|Julio Cortes|Spanish|ltr
+spa-muhammadasadabd|Muhammad Asad Abdurrasak Perez|Spanish|ltr
+spa-muhammadisagarc|Muhammad Isa Garcia|Spanish|ltr
+spa-raulgonzalezbor|Raul Gonzalez Bornez|Spanish|ltr
+swa-abdullahmuhamma|Abdullah Muhammad Abu Bakr|Swahili|ltr
+swa-alimuhsinalbarw|Ali Muhsin Al Barwani|Swahili|ltr
+swe-knutbernstrom|Knut Bernstrom|Swedish|ltr
+tgk-abdolmohammaday|Abdolmohammad Ayati|Tajik|ltr
+tgk-khojamirov|Khoja Mirov|Tajik|ltr
+tgk-wwwislamhouseco|Www.islamhouse.com|Tajik|ltr
+tam-abdulhameedbaqa|Abdulhameed Baqavi|Tamil|ltr
+tam-janturstfoundat|Jan Turst Foundation|Tamil|ltr
+tat-yakubibnnugman|Yakub Ibn Nugman|Tatar|ltr
+tel-abdulraheemmoha|Abdul Raheem Mohammad Moulana|Telugu|ltr
+tel-muhammadazizurr|Muhammad Aziz Ur Rehman|Telugu|ltr
+tha-groupfromthesoc|Group From The Society Of Graduates Of Thai Universities And Institutes|Thai|ltr
+tha-kingfahadquranc|King Fahad Quran Complex|Thai|ltr
+tur-abdulbakigolpin|Abdulbaki Golpinarli|Turkish|ltr
+tur-ademugur|Adem Ugur|Turkish|ltr
+tur-alibulac|Ali Bulac|Turkish|ltr
+tur-alifikriyavuz|Ali Fikri Yavuz|Turkish|ltr
+tur-celalyldrm|Celal Y Ld R M|Turkish|ltr
+tur-diyanetisleri|Diyanet Isleri|Turkish|ltr
+tur-diyanetisleri1|Diyanet Isleri|Turkish|ltr
+tur-diyanetvakfi|Diyanet Vakfi|Turkish|ltr
+tur-edipyuksel|Edip Yuksel|Turkish|ltr
+tur-elmallsadelesti|Elmal L Sadelestirilmis|Turkish|ltr
+tur-elmallsadelesti1|Elmal L Sadelestirilmis|Turkish|ltr
+tur-elmalilihamdiya|Elmalili Hamdi Yazir|Turkish|ltr
+tur-fizilalilkuran|Fizilal Il Kuran|Turkish|ltr
+tur-gultekinonan|Gultekin Onan|Turkish|ltr
+tur-hasanbasricanta|Hasan Basri Cantay|Turkish|ltr
+tur-ibnikesir|Ibni Kesir|Turkish|ltr
+tur-iskenderalimihr|Iskender Ali Mihr|Turkish|ltr
+tur-latinalphabet|Latin Alphabet|Turkish|ltr
+tur-latinalphabet1|Latin Alphabet|Turkish|ltr
+tur-muhammedesed|Muhammed Esed|Turkish|ltr
+tur-muhammetabay|Muhammet Abay|Turkish|ltr
+tur-muslimshahin|Muslim Shahin|Turkish|ltr
+tur-sabanpiris|Saban Piris|Turkish|ltr
+tur-shabanbritch|Shaban Britch|Turkish|ltr
+tur-suatyildirim|Suat Yildirim|Turkish|ltr
+tur-suleymanates|Suleyman Ates|Turkish|ltr
+tur-tefhimulkuran|Tefhim Ul Kuran|Turkish|ltr
+tur-wwwislamhouseco|Www.islamhouse.com|Turkish|ltr
+tur-ynozturk|Y. N. Ozturk|Turkish|ltr
+tur-yasarnuriozturk|Yasar Nuri Ozturk|Turkish|ltr
+tur-yasarnuriozturk1|Yasar Nuri Ozturk|Turkish|ltr
+twi-sheikhharounism|Sheikh Haroun Ismaeel|Twi|ltr
+uig-muhammadsaleh|Muhammad Saleh|Uighur|rtl
+uig-shaykhmuhammads|Shaykh Muhammad Saleh|Uighur|rtl
+ukr-drmikhailoyaqub|Dr. Mikhailo Yaqubovic|Ukrainian|ltr
+ukr-hadiabdollahian|Hadi Abdollahian|Ukrainian|ltr
+ukr-mykhayloyakubov|Mykhaylo Yakubovych|Ukrainian|ltr
+ukr-yakubovych|Yakubovych|Ukrainian|ltr
+urd-abulaalamaududi|Abul A Ala Maududi|Urdu|rtl
+urd-ahmedali|Ahmed Ali|Urdu|rtl
+urd-fatehmuhammadja|Fateh Muhammad Jalandhry|Urdu|rtl
+urd-mahmoodulhassan|Mahmood Ul Hassan|Urdu|rtl
+urd-muhammadhussain|Muhammad Hussain Najafi|Urdu|rtl
+urd-muhammadjunagar|Muhammad Junagarhi|Urdu|rtl
+urd-muhammadjunagar1|Muhammad Junagarhi, Muhammad Kazim|Urdu|ltr
+urd-muhammadkaramsh|Muhammad Karam Shah Al Azhari|Urdu|rtl
+urd-muhammadtahirul|Muhammad Tahir Ul Qadri|Urdu|rtl
+urd-muhammadtaqiusm|Muhammad Taqi Usmani|Urdu|rtl
+urd-syedzeeshanhaid|Syed Zeeshan Haider Jawadi|Urdu|rtl
+uzb-alaaudeenmansou|Alaaudeen Mansour|Uzbek|ltr
+uzb-alauddinmansour|Alauddin Mansour|Uzbek|ltr
+uzb-muhammadsodikmu|Muhammad Sodik Muhammad Yusuf|Uzbek|ltr
+vie-hassanabdulkari|Hassan Abdulkarim|Vietnamese|ltr
+vie-rowwadtranslati|Rowwad Translation Center|Vietnamese|ltr
+xho-imaamismaaeelng|Imaam Ismaaeel Ngqoyiyana|Xhosa|ltr
+yuw-muhammadbinabdu|Muhammad Bin Abdul Hamid Silika|Yau|ltr
+yor-shaykhaburahima|Shaykh Abu Rahimah Mikael Aykyuni|Yoruba|ltr
+zul-iqembulezifundi|Iqembu Lezifundiswa, Mussa Muhammad Telela , Uthman Mfanafuthi Msomi, Moulana Abdur Rahman Chilipa, Haji Ibrahim Mondli Japhet Mthembu, Moulana Imran Ngcobo, Moulana Eshaaq Osman|Zulu|ltr
