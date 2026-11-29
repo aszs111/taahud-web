@@ -138,26 +138,39 @@ function follow(r) {
     const el = document.querySelector(`.acard[data-a="${id}"]`);
     if (el) { const b = el.getBoundingClientRect(), box = document.getElementById("rbody").getBoundingClientRect(); if (b.top < box.top || b.bottom > box.bottom) el.scrollIntoView({ block: "center", behavior: "smooth" }); }
   }
-  const a = Q.ayat[id];
+  const a = Q.ayat[r.layout === 0 && r.mode === "idle" ? Q.firstOfPage(r.page) : id];
   const t = document.getElementById("rtitle");
   if (t) t.innerHTML = `<div style="font-size:21px">${Q.surah(a.sura).plain}</div><div class="muted small">الجزء ${D(a.juz)} • الحزب ${D(Math.floor((a.quarter - 1) / 4) + 1)} • صفحة ${D(r.layout === 0 ? r.page : a.page)}</div>`;
 }
 
 // ---- صفحة المصحف بخطوط QPC V1
 const fontsLoaded = new Map();
+/** يحمّل خط الصفحة بقاعدة @font-face ثم يتحقق منه؛ ويعيد المحاولة مرة عند الفشل. */
 function pageFont(n) {
-  if (!fontsLoaded.has(n)) {
-    const f = new FontFace(`qpc${n}`, `url(${BASE}fonts/qpc/p${String(n).padStart(3, "0")}.woff2)`);
-    fontsLoaded.set(n, f.load().then((ff) => { document.fonts.add(ff); return ff; }));
-  }
-  return fontsLoaded.get(n);
+  if (fontsLoaded.has(n)) return fontsLoaded.get(n);
+  const fam = `qpc${n}`, url = `${BASE}fonts/qpc/p${String(n).padStart(3, "0")}.woff2`;
+  const st = document.createElement("style");
+  st.textContent = `@font-face{font-family:"${fam}";src:url("${url}") format("woff2");font-display:block}`;
+  document.head.appendChild(st);
+  const tryLoad = async () => {
+    await document.fonts.load(`20px "${fam}"`, "\uFB51");
+    if (!document.fonts.check(`20px "${fam}"`, "\uFB51")) throw new Error("font");
+  };
+  const p = tryLoad().catch(() => new Promise((r) => setTimeout(r, 800)).then(tryLoad))
+    .catch(async () => {
+      // آخر محاولة: FontFace مباشرة
+      const f = new FontFace(fam, `url(${url})`); await f.load(); document.fonts.add(f);
+    })
+    .then(() => true, () => { fontsLoaded.delete(n); return false; });
+  fontsLoaded.set(n, p);
+  return p;
 }
 const fitCache = new Map();
 function fit(page, w, h) {
   const k = `${page.number}:${w}:${h}`;
   if (fitCache.has(k)) return fitCache.get(k);
   const c = document.createElement("canvas").getContext("2d");
-  c.font = `100px qpc${page.number}`;
+  c.font = `100px "qpc${page.number}"`;
   const space = c.measureText(" ").width;
   const nat = page.lines.map((l) => {
     if (l.type !== "t") return 0;
@@ -180,29 +193,31 @@ async function renderBody(r) {
   if (r.layout === 0) {
     const n = r.page, page = Q.pages[n - 1];
     body.innerHTML = `<div class="mpage" id="mpage"><div style="display:grid;place-items:center;height:100%"><div class="spinner"></div></div></div>`;
-    try { await Promise.all([pageFont(n), n <= 2 ? pageFont(3) : null]); } catch (_) {}
+    const [okFont] = await Promise.all([pageFont(n), n <= 2 ? pageFont(3) : true]);
     if (R !== r || r.page !== n) return;
     const box = document.getElementById("mpage");
     const w = box.clientWidth - 24, h = box.clientHeight - 34;
     if (n <= 2 && !fitCache.has("ref")) fit(Q.pages[2], w, h);
-    const f = fit(page, w, h);
+    const f = okFont ? fit(page, w, h) : { px: Math.min(w / 14, h / 15 / 1.72), just: page.lines.map(() => false) };
     const lh = f.px * 1.72;
+    const gl = (wd) => okFont ? wd.glyph : wd.ours.map((i) => Q.ayat[wd.ayahId].words[i]).join(" ");
+    const mk = (wd) => okFont ? wd.marker : "\u06DD" + D(Q.ayat[wd.ayahId].aya);
     let html = "";
     page.lines.forEach((l, i) => {
       if (l.type === "h") html += `<div class="mline center" style="height:${lh}px"><div class="mhead" style="height:${lh * 0.82}px"><div style="line-height:${lh * 0.82 - 10}px">سُورَةُ ${esc(Q.surah(l.sura).nameAr)}</div></div></div>`;
       else if (l.type === "b") html += `<div class="mline center" style="height:${lh}px;font-family:QPCBSML;font-size:${f.px * 1.05}px;direction:ltr">${esc(l.glyph)}</div>`;
       else {
-        html += `<div class="mline ${f.just[i] ? "just" : "center"}" style="height:${lh}px;font-family:qpc${n};font-size:${f.px}px;${f.just[i] ? "" : `gap:${f.px * 0.25}px`}">`;
+        html += `<div class="mline ${f.just[i] ? "just" : "center"}" style="height:${lh}px;font-family:${okFont ? `'qpc${n}'` : "Hafs"};font-size:${okFont ? f.px : f.px * 0.62}px;${f.just[i] ? "" : `gap:${f.px * 0.25}px`}">`;
         for (const w of l.words) {
-          if (w.glyph) html += `<span class="mw" data-a="${w.ayahId}" data-w="${w.ours.join(",")}">${esc(w.glyph)}</span>`;
-          if (w.marker && !Store.settings.hideAyahNumbers) html += `<span class="mk" data-a="${w.ayahId}">${esc(w.marker)}</span>`;
+          if (w.glyph) html += `<span class="mw" data-a="${w.ayahId}" data-w="${w.ours.join(",")}">${esc(gl(w))}</span>`;
+          if (w.marker && !Store.settings.hideAyahNumbers) html += `<span class="mk" data-a="${w.ayahId}">${esc(mk(w))}</span>`;
         }
         html += "</div>";
       }
     });
     box.innerHTML = html + `<div class="pnum">${D(n)}</div>`;
     const stroke = (Q.stroke[n - 1] || 0) + 0.004;
-    box.style.webkitTextStroke = `${(stroke * f.px).toFixed(2)}px currentColor`;
+    box.style.webkitTextStroke = okFont ? `${(stroke * f.px).toFixed(2)}px currentColor` : "";
   } else {
     // نص قرآني أو ترجمة
     const first = Q.firstOfSurah(Q.ayat[r.scr.from].sura);
@@ -272,7 +287,7 @@ function paintControls(r) {
   const mainIcon = r.mode === "recite" ? "pause" : r.mode === "listen" ? (r.audio && !r.audio.paused ? "pause" : "play_arrow") : r.preferred === "listen" ? "headphones" : "mic";
   const fa = Q.ayat[e.from], ta = Q.ayat[r.endId];
   c.innerHTML = `<div class="meta"><span class="grow">الجولة: ${D(r.mode === "listen" ? r.round || 1 : e.round)} من ${D(r.mode === "listen" ? s.rounds : e.rounds)}</span>
-    <span>${Q.surah(fa.sura).plain} ${D(fa.aya)} - ${fa.sura === ta.sura ? D(ta.aya) : Q.surah(ta.sura).plain + " " + D(ta.aya)}</span></div>
+    <span>${r.scr.to < 0 ? `من ${Q.surah(fa.sura).plain} ${D(fa.aya)}` : `${Q.surah(fa.sura).plain} ${D(fa.aya)} - ${fa.sura === ta.sura ? D(ta.aya) : Q.surah(ta.sura).plain + " " + D(ta.aya)}`}</span></div>
   <div class="prog ${e.mistakes ? "err" : ""}"><i style="width:${(done / total) * 100}%"></i></div>
   <div class="row" style="margin-top:8px">
     <div class="grow">
